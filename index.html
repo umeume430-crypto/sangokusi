@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#1b1712">
+<title>ミニ三国志</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- タイトル -->
+<section id="scr-title" class="screen active">
+  <div class="title-box">
+    <h1>ミニ三国志</h1>
+    <p class="sub">207年 三顧の礼</p>
+  </div>
+  <div class="menu">
+    <button class="btn primary" data-act="new">はじめから</button>
+    <button class="btn" data-act="continue" disabled>つづきから</button>
+    <p id="save-info" class="note"></p>
+    <button class="btn" disabled>設定</button>
+  </div>
+  <p id="load-msg" class="note"></p>
+</section>
+
+<!-- 勢力選択 -->
+<section id="scr-select" class="screen">
+  <header class="bar"><button class="btn small" data-act="back">戻る</button><h2>君主を選ぶ</h2></header>
+  <div id="faction-list" class="scroll"></div>
+  <div class="foot">
+    <div class="seg" id="difficulty">
+      <button data-v="easy">初級</button><button data-v="normal" class="on">中級</button><button data-v="hard">上級</button>
+    </div>
+    <button class="btn primary" data-act="start" disabled>この君主で始める</button>
+  </div>
+</section>
+
+<!-- メイン（マップ） -->
+<section id="scr-main" class="screen">
+  <header class="status">
+    <div><span id="st-date"></span> <span id="st-faction" class="chip"></span></div>
+    <div class="res"><span>金 <b id="st-gold"></b></span><span>兵糧 <b id="st-food"></b></span></div>
+  </header>
+  <div id="map-wrap"><svg id="map" xmlns="http://www.w3.org/2000/svg"></svg></div>
+  <div id="city-panel" class="panel"></div>
+  <div class="foot actions">
+    <button class="btn menu" id="btn-menu">メニュー</button>
+    <button class="btn primary" id="btn-cmd" disabled>コマンド</button>
+    <button class="btn" id="btn-end">ターン終了</button>
+  </div>
+</section>
+
+<!-- 下からせり上がるパネル（コマンド・武将選択・確認・報告で共用） -->
+<div id="sheet" class="sheet" hidden>
+  <div class="backdrop"></div>
+  <div class="sheet-body"></div>
+</div>
+<div id="toast" class="toast" hidden></div>
+
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

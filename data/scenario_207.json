@@ -1,0 +1,80 @@
+{
+  "id": "207",
+  "name": "207年 三顧の礼",
+  "year": 207,
+  "month": 1,
+  "factions": ["caocao", "liubiao", "sunquan", "liubei", "liuzhang", "zhanglu", "mateng"],
+  "cities": {
+    "ye": "caocao", "xuchang": "caocao", "luoyang": "caocao", "changan": "caocao",
+    "wan": "caocao", "shouchun": "caocao", "xuzhou": "caocao",
+    "xinye": "liubei",
+    "xiangyang": "liubiao", "jiangling": "liubiao", "jiangxia": "liubiao",
+    "chaisang": "sunquan", "jianye": "sunquan",
+    "chengdu": "liuzhang",
+    "hanzhong": "zhanglu",
+    "wuwei": "mateng"
+  },
+  "officers": {
+    "caocao":     { "faction": "caocao",   "city": "xuchang",   "loyalty": 100 },
+    "xunyu":      { "faction": "caocao",   "city": "xuchang",   "loyalty": 90 },
+    "xunyou":     { "faction": "caocao",   "city": "xuchang",   "loyalty": 92 },
+    "xuchu":      { "faction": "caocao",   "city": "xuchang",   "loyalty": 100 },
+    "zhanghe":    { "faction": "caocao",   "city": "ye",        "loyalty": 85 },
+    "xiahoudun":  { "faction": "caocao",   "city": "luoyang",   "loyalty": 100 },
+    "xiahouyuan": { "faction": "caocao",   "city": "changan",   "loyalty": 100 },
+    "caoren":     { "faction": "caocao",   "city": "wan",       "loyalty": 100 },
+    "xuhuang":    { "faction": "caocao",   "city": "wan",       "loyalty": 90 },
+    "zhangliao":  { "faction": "caocao",   "city": "shouchun",  "loyalty": 92 },
+    "chengyu":    { "faction": "caocao",   "city": "xuzhou",    "loyalty": 95 },
+
+    "liubiao":    { "faction": "liubiao",  "city": "xiangyang", "loyalty": 100 },
+    "caimao":     { "faction": "liubiao",  "city": "xiangyang", "loyalty": 75 },
+    "kuaiyue":    { "faction": "liubiao",  "city": "xiangyang", "loyalty": 70 },
+    "huangzhong": { "faction": "liubiao",  "city": "jiangling", "loyalty": 72 },
+    "liuqi":      { "faction": "liubiao",  "city": "jiangxia",  "loyalty": 95 },
+    "wenpin":     { "faction": "liubiao",  "city": "jiangxia",  "loyalty": 85 },
+
+    "sunquan":    { "faction": "sunquan",  "city": "jianye",    "loyalty": 100 },
+    "zhangzhao":  { "faction": "sunquan",  "city": "jianye",    "loyalty": 95 },
+    "lumeng":     { "faction": "sunquan",  "city": "jianye",    "loyalty": 95 },
+    "zhouyu":     { "faction": "sunquan",  "city": "chaisang",  "loyalty": 100 },
+    "lusu":       { "faction": "sunquan",  "city": "chaisang",  "loyalty": 95 },
+    "chengpu":    { "faction": "sunquan",  "city": "chaisang",  "loyalty": 95 },
+    "huanggai":   { "faction": "sunquan",  "city": "chaisang",  "loyalty": 100 },
+    "ganning":    { "faction": "sunquan",  "city": "chaisang",  "loyalty": 85 },
+
+    "liubei":     { "faction": "liubei",   "city": "xinye",     "loyalty": 100 },
+    "guanyu":     { "faction": "liubei",   "city": "xinye",     "loyalty": 100 },
+    "zhangfei":   { "faction": "liubei",   "city": "xinye",     "loyalty": 100 },
+    "zhaoyun":    { "faction": "liubei",   "city": "xinye",     "loyalty": 100 },
+    "sunqian":    { "faction": "liubei",   "city": "xinye",     "loyalty": 95 },
+    "mizhu":      { "faction": "liubei",   "city": "xinye",     "loyalty": 100 },
+    "zhugeliang": { "faction": null,       "city": "xinye",     "loyalty": 0, "status": "free", "visits": 3 },
+
+    "liuzhang":   { "faction": "liuzhang", "city": "chengdu",   "loyalty": 100 },
+    "zhangren":   { "faction": "liuzhang", "city": "chengdu",   "loyalty": 95 },
+    "fazheng":    { "faction": "liuzhang", "city": "chengdu",   "loyalty": 55 },
+    "yanyan":     { "faction": "liuzhang", "city": "chengdu",   "loyalty": 85 },
+    "huangquan":  { "faction": "liuzhang", "city": "chengdu",   "loyalty": 90 },
+    "liyan":      { "faction": "liuzhang", "city": "chengdu",   "loyalty": 70 },
+
+    "zhanglu":    { "faction": "zhanglu",  "city": "hanzhong",  "loyalty": 100 },
+    "yanpu":      { "faction": "zhanglu",  "city": "hanzhong",  "loyalty": 90 },
+    "yangsong":   { "faction": "zhanglu",  "city": "hanzhong",  "loyalty": 60 },
+    "zhangwei":   { "faction": "zhanglu",  "city": "hanzhong",  "loyalty": 100 },
+
+    "mateng":     { "faction": "mateng",   "city": "wuwei",     "loyalty": 100 },
+    "machao":     { "faction": "mateng",   "city": "wuwei",     "loyalty": 100 },
+    "hansui":     { "faction": "mateng",   "city": "wuwei",     "loyalty": 70 },
+    "pangde":     { "faction": "mateng",   "city": "wuwei",     "loyalty": 95 },
+    "madai":      { "faction": "mateng",   "city": "wuwei",     "loyalty": 100 }
+  },
+  "events": [
+    { "id": "sanguzhili", "name": "三顧の礼",
+      "when": { "yearUntil": 207, "faction": "liubei", "holdsCity": "xinye" },
+      "effect": { "join": "zhugeliang", "faction": "liubei" } },
+    { "id": "liubiao_death", "name": "劉表の死",
+      "when": { "year": 208, "month": 8 },
+      "effect": { "dies": "liubiao" } }
+  ]
+}

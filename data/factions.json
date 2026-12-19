@@ -1,0 +1,11 @@
+{
+  "factions": [
+    { "id": "caocao",    "name": "曹操軍", "ruler": "caocao",    "color": "#3b6fd1" },
+    { "id": "liubiao",   "name": "劉表軍", "ruler": "liubiao",   "color": "#8e5ac8" },
+    { "id": "sunquan",   "name": "孫権軍", "ruler": "sunquan",   "color": "#d84a3a" },
+    { "id": "liubei",    "name": "劉備軍", "ruler": "liubei",    "color": "#2f9e57" },
+    { "id": "liuzhang",  "name": "劉璋軍", "ruler": "liuzhang",  "color": "#e0a420" },
+    { "id": "zhanglu",   "name": "張魯軍", "ruler": "zhanglu",   "color": "#2aa6a6" },
+    { "id": "mateng",    "name": "馬騰軍", "ruler": "mateng",    "color": "#9c6b3e" }
+  ]
+}

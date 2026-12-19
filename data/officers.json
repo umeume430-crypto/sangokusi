@@ -1,0 +1,57 @@
+{
+  "officers": [
+    { "id": "caocao",      "name": "曹操",   "lead": 95, "war": 72, "int": 92, "pol": 93, "born": 155, "died": 220 },
+    { "id": "xiahoudun",   "name": "夏侯惇", "lead": 87, "war": 88, "int": 58, "pol": 66, "born": 157, "died": 220 },
+    { "id": "xiahouyuan",  "name": "夏侯淵", "lead": 84, "war": 86, "int": 52, "pol": 48, "born": 160, "died": 219 },
+    { "id": "caoren",      "name": "曹仁",   "lead": 88, "war": 82, "int": 62, "pol": 56, "born": 168, "died": 223 },
+    { "id": "zhangliao",   "name": "張遼",   "lead": 92, "war": 90, "int": 76, "pol": 55, "born": 169, "died": 222 },
+    { "id": "xuchu",       "name": "許褚",   "lead": 66, "war": 95, "int": 32, "pol": 22, "born": 170, "died": 230 },
+    { "id": "xuhuang",     "name": "徐晃",   "lead": 85, "war": 87, "int": 62, "pol": 45, "born": 169, "died": 227 },
+    { "id": "zhanghe",     "name": "張郃",   "lead": 88, "war": 86, "int": 66, "pol": 50, "born": 167, "died": 231 },
+    { "id": "xunyu",       "name": "荀彧",   "lead": 50, "war": 18, "int": 94, "pol": 97, "born": 163, "died": 212 },
+    { "id": "xunyou",      "name": "荀攸",   "lead": 68, "war": 30, "int": 93, "pol": 82, "born": 157, "died": 214 },
+    { "id": "chengyu",     "name": "程昱",   "lead": 74, "war": 48, "int": 88, "pol": 78, "born": 141, "died": 220 },
+
+    { "id": "liubiao",     "name": "劉表",   "lead": 60, "war": 38, "int": 74, "pol": 80, "born": 142, "died": 208 },
+    { "id": "caimao",      "name": "蔡瑁",   "lead": 74, "war": 66, "int": 64, "pol": 58, "born": 160, "died": 220 },
+    { "id": "huangzhong",  "name": "黄忠",   "lead": 86, "war": 93, "int": 62, "pol": 50, "born": 148, "died": 220 },
+    { "id": "wenpin",      "name": "文聘",   "lead": 80, "war": 78, "int": 60, "pol": 52, "born": 165, "died": 228 },
+    { "id": "kuaiyue",     "name": "蒯越",   "lead": 52, "war": 32, "int": 88, "pol": 82, "born": 160, "died": 214 },
+    { "id": "liuqi",       "name": "劉琦",   "lead": 48, "war": 40, "int": 64, "pol": 62, "born": 180, "died": 209 },
+
+    { "id": "sunquan",     "name": "孫権",   "lead": 80, "war": 66, "int": 82, "pol": 88, "born": 182, "died": 252 },
+    { "id": "zhouyu",      "name": "周瑜",   "lead": 95, "war": 72, "int": 95, "pol": 84, "born": 175, "died": 210 },
+    { "id": "lusu",        "name": "魯粛",   "lead": 80, "war": 52, "int": 90, "pol": 86, "born": 172, "died": 217 },
+    { "id": "zhangzhao",   "name": "張昭",   "lead": 30, "war": 18, "int": 82, "pol": 94, "born": 156, "died": 236 },
+    { "id": "chengpu",     "name": "程普",   "lead": 80, "war": 76, "int": 64, "pol": 58, "born": 150, "died": 210 },
+    { "id": "huanggai",    "name": "黄蓋",   "lead": 76, "war": 80, "int": 64, "pol": 56, "born": 150, "died": 215 },
+    { "id": "ganning",     "name": "甘寧",   "lead": 84, "war": 92, "int": 66, "pol": 30, "born": 170, "died": 220 },
+    { "id": "lumeng",      "name": "呂蒙",   "lead": 86, "war": 80, "int": 84, "pol": 70, "born": 178, "died": 219 },
+
+    { "id": "liubei",      "name": "劉備",   "lead": 78, "war": 72, "int": 74, "pol": 80, "born": 161, "died": 223 },
+    { "id": "guanyu",      "name": "関羽",   "lead": 92, "war": 96, "int": 74, "pol": 62, "born": 160, "died": 219 },
+    { "id": "zhangfei",    "name": "張飛",   "lead": 86, "war": 97, "int": 34, "pol": 24, "born": 165, "died": 221 },
+    { "id": "zhaoyun",     "name": "趙雲",   "lead": 88, "war": 94, "int": 74, "pol": 64, "born": 168, "died": 229 },
+    { "id": "sunqian",     "name": "孫乾",   "lead": 30, "war": 28, "int": 72, "pol": 78, "born": 165, "died": 215 },
+    { "id": "mizhu",       "name": "糜竺",   "lead": 28, "war": 22, "int": 66, "pol": 82, "born": 165, "died": 221 },
+    { "id": "zhugeliang",  "name": "諸葛亮", "lead": 92, "war": 40, "int": 99, "pol": 96, "born": 181, "died": 234 },
+
+    { "id": "liuzhang",    "name": "劉璋",   "lead": 42, "war": 30, "int": 54, "pol": 68, "born": 162, "died": 219 },
+    { "id": "zhangren",    "name": "張任",   "lead": 84, "war": 82, "int": 72, "pol": 48, "born": 170, "died": 214 },
+    { "id": "fazheng",     "name": "法正",   "lead": 66, "war": 44, "int": 94, "pol": 80, "born": 176, "died": 220 },
+    { "id": "yanyan",      "name": "厳顔",   "lead": 80, "war": 82, "int": 66, "pol": 54, "born": 150, "died": 222 },
+    { "id": "huangquan",   "name": "黄権",   "lead": 76, "war": 56, "int": 82, "pol": 80, "born": 170, "died": 240 },
+    { "id": "liyan",       "name": "李厳",   "lead": 82, "war": 80, "int": 76, "pol": 78, "born": 170, "died": 234 },
+
+    { "id": "zhanglu",     "name": "張魯",   "lead": 60, "war": 40, "int": 74, "pol": 82, "born": 170, "died": 216 },
+    { "id": "yanpu",       "name": "閻圃",   "lead": 34, "war": 26, "int": 80, "pol": 76, "born": 170, "died": 230 },
+    { "id": "yangsong",    "name": "楊松",   "lead": 18, "war": 22, "int": 52, "pol": 46, "born": 170, "died": 215 },
+    { "id": "zhangwei",    "name": "張衛",   "lead": 68, "war": 70, "int": 40, "pol": 34, "born": 175, "died": 215 },
+
+    { "id": "mateng",      "name": "馬騰",   "lead": 82, "war": 84, "int": 48, "pol": 56, "born": 156, "died": 212 },
+    { "id": "machao",      "name": "馬超",   "lead": 88, "war": 97, "int": 46, "pol": 30, "born": 176, "died": 222 },
+    { "id": "hansui",      "name": "韓遂",   "lead": 80, "war": 74, "int": 72, "pol": 62, "born": 140, "died": 215 },
+    { "id": "pangde",      "name": "龐徳",   "lead": 80, "war": 92, "int": 64, "pol": 40, "born": 170, "died": 219 },
+    { "id": "madai",       "name": "馬岱",   "lead": 74, "war": 80, "int": 52, "pol": 44, "born": 180, "died": 240 }
+  ]
+}

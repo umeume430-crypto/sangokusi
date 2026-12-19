@@ -1,0 +1,5 @@
+# GitHub にのせないファイル（パソコンには残る）
+# Claude Code 用の設定・書類
+.claude/
+CLAUDE.md
+要件定義書.md
